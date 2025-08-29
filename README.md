@@ -7,7 +7,7 @@ This project highlights my ability to create clean, responsive UIs while followi
 ---
 
 ## Features
-- Mobile-first responsive design (optimized for all devices)
+- Responsive design (optimized for all devices)
 - Modern layout with Flexbox & CSS Grid
 - Smooth scrolling navigation
 - Organized, accessible HTML structure
